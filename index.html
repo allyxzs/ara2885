@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARA 2885 · Historian · Genealogy</title><meta name="description" content="Tracing families through records, memories and — carefully — DNA.">
+<style>
+:root{--c:#166534;--soft:#dcfce7}*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:var(--soft);color:#1c1917}
+header{background:var(--c);color:#fff;padding:1.2rem}header h1{margin:.2rem 0;font-size:1.5rem}.icon{font-size:2.2rem}
+main{max-width:960px;margin:auto;padding:1rem;display:grid;gap:1rem}section{background:#fff;border-radius:14px;padding:1rem;box-shadow:0 2px 8px #0002}
+button,select,input,textarea{font:inherit;padding:.45rem .6rem;border-radius:8px;border:1px solid #a8a29e}button{background:var(--c);color:#fff;border:0;cursor:pointer;margin:.15rem}
+button.ghost{background:#fff;color:var(--c);border:1px solid var(--c)}button.done{opacity:.45}
+.card{border:1px solid #e7e5e4;border-radius:10px;padding:.7rem;margin:.5rem 0}label{display:block;margin:.4rem 0}
+textarea{width:100%;min-height:90px}footer{text-align:center;padding:1rem;color:#57534e}
+.layout1 section{border-left:6px solid var(--c)}.layout2 section{border-top:6px solid var(--c)}
+.layout3 main{max-width:760px}.layout3 section{border-radius:4px}.layout4 section{border:2px dashed var(--c)}
+.tl{border-left:4px solid var(--c);margin-left:.6rem;padding-left:1rem}.tl div{margin:.6rem 0}
+</style></head><body class="layout0">
+<header><div class="icon">🌳</div><h1 id="h1"></h1><p id="tag"></p>
+<label>🌐 <select id="lang"><option value="en">English</option><option value="pt">Português</option><option value="es">Español</option></select></label></header>
+<main>
+<section><h2 id="toolH"></h2><div id="tool" data-tool="genealogy"></div></section>
+<section><h2 id="factsH"></h2><input id="q" type="search" style="width:100%"><div id="facts"></div></section>
+<section><h2 id="quizH"></h2><div id="quiz"></div><button id="check"></button> <strong id="score"></strong><div id="feedback"></div></section>
+<section><h2 id="notesH"></h2><textarea id="notes"></textarea><p id="saveNote"></p></section>
+</main><footer>ARA 2885 · <a href="https://allyxzs.github.io/ara2899/" id="home"></a></footer>
+<script>
+const D={"num": 2885, "role": 0, "theme": "genealogy", "kind": "log", "content": {"facts": [{"en": "Genealogy works backwards from what you know, proving each parent-child link with a record before moving on.", "es": "La genealogía trabaja hacia atrás desde lo que sabes, probando cada vínculo padre/madre-hijo con un registro antes de avanzar.", "pt": "A genealogia trabalha de trás para frente a partir do que você sabe, provando cada vínculo pai/mãe-filho com um registro antes de avançar."}, {"en": "Birth, marriage and death records, censuses and church books are the backbone of most family research.", "es": "Los registros de nacimiento, matrimonio y defunción, los censos y los libros parroquiales son la base de la mayoría de las investigaciones familiares.", "pt": "Registros de nascimento, casamento e óbito, censos e livros de igreja são a base da maioria das pesquisas familiares."}, {"en": "Surnames were not always fixed: spelling changed, and many families adopted hereditary surnames only in recent centuries.", "es": "Los apellidos no siempre fueron fijos: la ortografía cambiaba, y muchas familias adoptaron apellidos hereditarios solo en siglos recientes.", "pt": "Sobrenomes nem sempre foram fixos: a grafia mudava, e muitas famílias adotaram sobrenomes hereditários apenas nos últimos séculos."}, {"en": "Oral family stories are valuable clues, but dates and places in them often shift and need checking against documents.", "es": "Las historias orales familiares son pistas valiosas, pero las fechas y lugares suelen cambiar y deben comprobarse con documentos.", "pt": "Histórias orais de família são pistas valiosas, mas datas e lugares nelas muitas vezes mudam e precisam ser conferidos com documentos."}, {"en": "DNA tests can suggest regions of ancestry and find relatives, but they cannot by themselves name your ancestors.", "es": "Las pruebas de ADN pueden sugerir regiones de ascendencia y encontrar parientes, pero por sí solas no pueden nombrar a tus antepasados.", "pt": "Testes de DNA podem sugerir regiões de ancestralidade e encontrar parentes, mas sozinhos não podem nomear seus antepassados."}, {"en": "Good practice protects living people's privacy: do not publish their birth dates, addresses or DNA results without consent.", "es": "Una buena práctica protege la privacidad de las personas vivas: no publiques sus fechas de nacimiento, direcciones ni resultados de ADN sin consentimiento.", "pt": "Boa prática protege a privacidade de pessoas vivas: não publique datas de nascimento, endereços ou resultados de DNA sem consentimento."}], "items": [{"detail": {"en": "About 100 BC, Chinese historian Sima Qian included genealogical tables of rulers in the Shiji, an early model of recorded lineage.", "es": "Hacia el 100 a.C., el historiador chino Sima Qian incluyó tablas genealógicas de gobernantes en el Shiji, un modelo temprano de linaje registrado.", "pt": "Por volta de 100 a.C., o historiador chinês Sima Qian incluiu tabelas genealógicas de governantes no Shiji, um modelo antigo de linhagem registrada."}, "name": {"en": "Sima Qian's histories", "es": "Historias de Sima Qian", "pt": "Histórias de Sima Qian"}, "year": -100}, {"detail": {"en": "In 1086, William the Conqueror's survey recorded landholders across much of England, a treasure for medieval genealogy.", "es": "En 1086, el estudio de Guillermo el Conquistador registró a los terratenientes en gran parte de Inglaterra, un tesoro para la genealogía medieval.", "pt": "Em 1086, o levantamento de Guilherme, o Conquistador, registrou proprietários de terras em grande parte da Inglaterra, um tesouro para a genealogia medieval."}, "name": {"en": "Domesday Book", "es": "Libro Domesday", "pt": "Livro do Juízo Final (Domesday)"}, "year": 1086}, {"detail": {"en": "In 1538, Thomas Cromwell ordered English parishes to record baptisms, marriages and burials, creating records genealogists still use.", "es": "En 1538, Thomas Cromwell ordenó a las parroquias inglesas registrar bautismos, matrimonios y entierros, creando registros que los genealogistas aún usan.", "pt": "Em 1538, Thomas Cromwell ordenou que paróquias inglesas registrassem batismos, casamentos e sepultamentos, criando registros que genealogistas ainda usam."}, "name": {"en": "Parish registers ordered in England", "es": "Registros parroquiales ordenados en Inglaterra", "pt": "Registros paroquiais ordenados na Inglaterra"}, "year": 1538}, {"detail": {"en": "In 1790, the first United States census counted about 3.9 million people, naming heads of household.", "es": "En 1790, el primer censo de Estados Unidos contó unos 3,9 millones de personas, nombrando a los cabezas de familia.", "pt": "Em 1790, o primeiro censo dos Estados Unidos contou cerca de 3,9 milhões de pessoas, nomeando os chefes de família."}, "name": {"en": "First United States census", "es": "Primer censo de Estados Unidos", "pt": "Primeiro censo dos Estados Unidos"}, "year": 1790}, {"detail": {"en": "In 1837, civil registration of births, marriages and deaths began in England and Wales, standardising records beyond church books.", "es": "En 1837 comenzó el registro civil de nacimientos, matrimonios y defunciones en Inglaterra y Gales, estandarizando registros más allá de los libros parroquiales.", "pt": "Em 1837, começou o registro civil de nascimentos, casamentos e óbitos na Inglaterra e no País de Gales, padronizando registros além dos livros de igreja."}, "name": {"en": "Civil registration in England and Wales", "es": "Registro civil en Inglaterra y Gales", "pt": "Registro civil na Inglaterra e no País de Gales"}, "year": 1837}, {"detail": {"en": "In 2000, Family Tree DNA was founded, helping bring DNA testing for family history to the public in the early 2000s.", "es": "En 2000 se fundó Family Tree DNA, ayudando a llevar las pruebas de ADN para historia familiar al público a principios de los años 2000.", "pt": "Em 2000, foi fundada a Family Tree DNA, ajudando a levar testes de DNA para história familiar ao público no início dos anos 2000."}, "name": {"en": "Commercial DNA genealogy", "es": "Genealogía comercial por ADN", "pt": "Genealogia comercial por DNA"}, "year": 2000}], "name": {"en": "Genealogy", "es": "Genealogía", "pt": "Genealogia"}, "quiz": [{"answer": 2, "options": [{"en": "Copy any online tree with your surname", "es": "Copiar cualquier árbol en línea con tu apellido", "pt": "Copiar qualquer árvore online com seu sobrenome"}, {"en": "Guess missing generations", "es": "Adivinar las generaciones que faltan", "pt": "Adivinhar gerações que faltam"}, {"en": "Prove each link with records, step by step", "es": "Probar cada vínculo con registros, paso a paso", "pt": "Provar cada vínculo com registros, passo a passo"}], "q": {"en": "What is the safest way to build a family tree?", "es": "¿Cuál es la forma más segura de construir un árbol genealógico?", "pt": "Qual é a forma mais segura de montar uma árvore genealógica?"}}, {"answer": 0, "options": [{"en": "A census", "es": "Un censo", "pt": "Um censo"}, {"en": "A recipe book", "es": "Un libro de recetas", "pt": "Um livro de receitas"}, {"en": "A weather diary", "es": "Un diario del clima", "pt": "Um diário do tempo"}], "q": {"en": "Which record lists a household at one moment in time?", "es": "¿Qué registro enumera un hogar en un momento concreto?", "pt": "Qual registro lista uma família em um momento específico?"}}, {"answer": 1, "options": [{"en": "Suggest regions of ancestry", "es": "Sugerir regiones de ascendencia", "pt": "Sugerir regiões de ancestralidade"}, {"en": "Name each of your ancestors", "es": "Nombrar a cada uno de tus antepasados", "pt": "Nomear cada um dos seus antepassados"}, {"en": "Match you with relatives", "es": "Relacionarte con parientes", "pt": "Conectar você a parentes"}], "q": {"en": "What can a DNA ancestry test NOT do by itself?", "es": "¿Qué NO puede hacer por sí sola una prueba de ascendencia por ADN?", "pt": "O que um teste de ancestralidade por DNA NÃO pode fazer sozinho?"}}], "tagline": {"en": "Tracing families through records, memories and — carefully — DNA.", "es": "Rastreando familias mediante registros, recuerdos y —con cuidado— ADN.", "pt": "Rastreando famílias por registros, memórias e — com cuidado — DNA."}, "terms": [{"def": {"en": "A person from whom you descend, such as a grandparent or earlier forebear.", "es": "Persona de la que desciendes, como un abuelo, una abuela o alguien de una generación anterior.", "pt": "Pessoa de quem você descende, como um avô, uma avó ou alguém de geração anterior."}, "term": {"en": "Ancestor", "es": "Antepasado", "pt": "Antepassado"}}, {"def": {"en": "A diagram showing a person's parents, grandparents and earlier ancestors.", "es": "Diagrama que muestra a los padres, abuelos y antepasados anteriores de una persona.", "pt": "Diagrama que mostra pais, avós e antepassados anteriores de uma pessoa."}, "term": {"en": "Pedigree chart", "es": "Cuadro de ascendencia", "pt": "Quadro de ascendência"}}, {"def": {"en": "An official count of a population, often listing households, ages and occupations.", "es": "Recuento oficial de una población, que a menudo enumera hogares, edades y ocupaciones.", "pt": "Contagem oficial de uma população, muitas vezes listando famílias, idades e ocupações."}, "term": {"en": "Census", "es": "Censo", "pt": "Censo"}}, {"def": {"en": "A record created at or near the time of an event by someone with direct knowledge.", "es": "Registro creado en el momento del hecho o cerca de él, por alguien con conocimiento directo.", "pt": "Registro criado no momento do evento ou perto dele, por alguém com conhecimento direto."}, "term": {"en": "Primary source", "es": "Fuente primaria", "pt": "Fonte primária"}}]}, "str": {"en": {"facts": "History facts", "search": "Search facts…", "quiz": "Quiz", "score": "Score", "check": "Check answers", "tool": "Theme tool", "notes": "My notes", "fav": "Favorite", "save": "Saved locally in your browser.", "correct": "Correct!", "wrong": "Not quite.", "home": "Catalog hub", "timeline": "Timeline", "bce": "BCE", "ce": "CE", "clickOrder": "Click the entries from oldest to newest.", "reset": "Reset", "wellDone": "Perfect order!", "tryAgain": "Not yet — keep going.", "yearsBetween": "Years between the two selected entries:", "pickTwo": "Pick two entries", "add": "Add", "title": "Title", "year": "Year", "detail": "Detail", "records": "My records", "remove": "Remove", "plan": "My plan", "generate": "Generate", "result": "Result", "checklist": "Checklist", "layers": "Layers, youngest first — click in that order:", "distance": "Distance (km)", "speed": "Speed (km/day)", "days": "Estimated days:", "scaleCm": "Map distance (cm)", "scaleRatio": "Scale 1 :", "realKm": "Real distance (km):", "base": "Base side (m)", "height": "Height (m)", "volume": "Volume (m³):", "slope": "Slope angle (°):", "person": "Person", "parent": "Parent / ancestor", "tradition": "Tradition", "when": "When / occasion", "coin": "Coin / piece", "origin": "Origin", "story": "Story seed", "transcribe": "Copy the term exactly:", "verify": "Verify", "exact": "Exact copy!", "differs": "Different — compare letter by letter."}, "pt": {"facts": "Fatos históricos", "search": "Buscar fatos…", "quiz": "Quiz", "score": "Pontos", "check": "Conferir respostas", "tool": "Ferramenta do tema", "notes": "Minhas notas", "fav": "Favorito", "save": "Salvo localmente no seu navegador.", "correct": "Correto!", "wrong": "Não foi dessa vez.", "home": "Hub catálogo", "timeline": "Linha do tempo", "bce": "a.C.", "ce": "d.C.", "clickOrder": "Clique nas entradas da mais antiga para a mais recente.", "reset": "Reiniciar", "wellDone": "Ordem perfeita!", "tryAgain": "Ainda não — continue.", "yearsBetween": "Anos entre as duas entradas selecionadas:", "pickTwo": "Escolha duas entradas", "add": "Adicionar", "title": "Título", "year": "Ano", "detail": "Detalhe", "records": "Meus registros", "remove": "Remover", "plan": "Meu plano", "generate": "Gerar", "result": "Resultado", "checklist": "Checklist", "layers": "Camadas, da mais recente para a mais antiga — clique nessa ordem:", "distance": "Distância (km)", "speed": "Velocidade (km/dia)", "days": "Dias estimados:", "scaleCm": "Distância no mapa (cm)", "scaleRatio": "Escala 1 :", "realKm": "Distância real (km):", "base": "Lado da base (m)", "height": "Altura (m)", "volume": "Volume (m³):", "slope": "Ângulo de inclinação (°):", "person": "Pessoa", "parent": "Pai/mãe ou ancestral", "tradition": "Tradição", "when": "Quando / ocasião", "coin": "Moeda / peça", "origin": "Origem", "story": "Semente de história", "transcribe": "Copie o termo exatamente:", "verify": "Verificar", "exact": "Cópia exata!", "differs": "Diferente — compare letra a letra."}, "es": {"facts": "Datos históricos", "search": "Buscar datos…", "quiz": "Cuestionario", "score": "Puntos", "check": "Revisar respuestas", "tool": "Herramienta del tema", "notes": "Mis notas", "fav": "Favorito", "save": "Guardado localmente en tu navegador.", "correct": "¡Correcto!", "wrong": "No es esa.", "home": "Hub catálogo", "timeline": "Línea de tiempo", "bce": "a. C.", "ce": "d. C.", "clickOrder": "Haz clic en las entradas de la más antigua a la más reciente.", "reset": "Reiniciar", "wellDone": "¡Orden perfecto!", "tryAgain": "Todavía no — sigue.", "yearsBetween": "Años entre las dos entradas elegidas:", "pickTwo": "Elige dos entradas", "add": "Añadir", "title": "Título", "year": "Año", "detail": "Detalle", "records": "Mis registros", "remove": "Quitar", "plan": "Mi plan", "generate": "Generar", "result": "Resultado", "checklist": "Lista", "layers": "Capas, de la más reciente a la más antigua — haz clic en ese orden:", "distance": "Distancia (km)", "speed": "Velocidad (km/día)", "days": "Días estimados:", "scaleCm": "Distancia en el mapa (cm)", "scaleRatio": "Escala 1 :", "realKm": "Distancia real (km):", "base": "Lado de la base (m)", "height": "Altura (m)", "volume": "Volumen (m³):", "slope": "Ángulo de inclinación (°):", "person": "Persona", "parent": "Padre/madre o ancestro", "tradition": "Tradición", "when": "Cuándo / ocasión", "coin": "Moneda / pieza", "origin": "Origen", "story": "Semilla de historia", "transcribe": "Copia el término exactamente:", "verify": "Verificar", "exact": "¡Copia exacta!", "differs": "Diferente — compara letra a letra."}}, "toolTitle": {"en": "Local family tree", "pt": "Árvore genealógica local", "es": "Árbol genealógico local"}, "roleNames": {"en": "Historian", "pt": "Historiador", "es": "Historiador"}};
+const NS='ara2885:';
+let lang=localStorage.getItem(NS+'lang')||'en';
+const $=id=>document.getElementById(id);
+const S=()=>D.str[lang], C=()=>D.content;
+const fmtY=y=>y<0?Math.abs(y)+' '+S().bce:y+' '+S().ce;
+const escH=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function timelineHTML(){return '<div class="tl">'+[...C().items].sort((a,b)=>a.year-b.year).map(i=>`<div><strong>${fmtY(i.year)}</strong> — ${escH(i.name[lang])}<br><small>${escH(i.detail[lang])}</small></div>`).join('')+'</div>'}
+function tool(){
+ const el=$('tool'), k=D.kind;
+ if(k==='timeline'){
+  const order=[...C().items.keys()].sort((a,b)=>C().items[a].year-C().items[b].year);
+  let picked=[];
+  el.innerHTML=`<p>${S().clickOrder}</p><div id="btns"></div><p id="msg"></p><button id="rst" class="ghost">${S().reset}</button>
+  <h3>${S().timeline}</h3>${timelineHTML()}
+  <h3>${S().pickTwo}</h3><select id="a">${C().items.map((i,x)=>`<option value="${x}">${escH(i.name[lang])} (${fmtY(i.year)})</option>`).join('')}</select>
+  <select id="b">${C().items.map((i,x)=>`<option value="${x}">${escH(i.name[lang])} (${fmtY(i.year)})</option>`).join('')}</select>
+  <p id="diff"></p>`;
+  const shuffled=[...C().items.keys()].sort(()=>0.5-Math.random());
+  const draw=()=>{$('btns').innerHTML=shuffled.map(x=>`<button data-x="${x}" class="${picked.includes(x)?'done':''}">${escH(C().items[x].name[lang])}</button>`).join('');
+   $('btns').querySelectorAll('button').forEach(b=>b.onclick=()=>{const x=+b.dataset.x;if(picked.includes(x))return;picked.push(x);
+    $('msg').textContent=picked.length<order.length?S().tryAgain:(JSON.stringify(picked)===JSON.stringify(order)?S().wellDone:S().tryAgain);draw()})};
+  draw();$('rst').onclick=()=>{picked=[];$('msg').textContent='';draw()};
+  const upd=()=>{$('diff').textContent=S().yearsBetween+' '+Math.abs(C().items[$('a').value].year-C().items[$('b').value].year)};
+  $('a').onchange=upd;$('b').onchange=upd;$('b').selectedIndex=C().items.length-1;upd();
+ }
+ else if(k==='plan'){
+  const done=JSON.parse(localStorage.getItem(NS+'plan')||'[]');
+  el.innerHTML=`<label>${S().title} <select id="sel">${C().items.map((i,x)=>`<option value="${x}">${escH(i.name[lang])} (${fmtY(i.year)})</option>`).join('')}</select></label>
+  <div class="card" id="selInfo"></div><h3>${S().checklist}</h3>`+
+  C().terms.map((t,x)=>`<label><input type="checkbox" class="ck" value="${x}" ${done.includes(x)?'checked':''}> <strong>${escH(t.term[lang])}</strong> — ${escH(t.def[lang])}</label>`).join('')+
+  `<button id="gen">${S().generate}</button><div class="card" id="out"></div>`;
+  const info=()=>{const i=C().items[$('sel').value];$('selInfo').innerHTML=`<strong>${escH(i.name[lang])}</strong> (${fmtY(i.year)})<br>${escH(i.detail[lang])}`};
+  $('sel').onchange=info;info();
+  el.querySelectorAll('.ck').forEach(x=>x.onchange=()=>localStorage.setItem(NS+'plan',JSON.stringify([...el.querySelectorAll('.ck:checked')].map(y=>+y.value))));
+  $('gen').onclick=()=>{const i=C().items[$('sel').value];const steps=[...el.querySelectorAll('.ck:checked')].map(y=>C().terms[y.value].term[lang]);
+   $('out').textContent=S().plan+': '+i.name[lang]+' ('+fmtY(i.year)+') — '+steps.join(' → ')};
+ }
+ else if(k==='log'){
+  el.innerHTML=`<label>${S().title} <input id="t1"></label><label>${S().year} <input id="t2" type="number"></label>
+  <label>${S().detail} <input id="t3"></label><button id="add">${S().add}</button><h3>${S().records}</h3><ul id="list"></ul>
+  <h3>${S().timeline}</h3>${timelineHTML()}`;
+  const draw=()=>{const a=JSON.parse(localStorage.getItem(NS+'log')||'[]');
+   $('list').innerHTML=a.map((r,x)=>`<li><strong>${escH(r.t)}</strong> ${r.y?fmtY(+r.y):''} — ${escH(r.d)} <button data-rm="${x}" class="ghost">${S().remove}</button></li>`).join('');
+   $('list').querySelectorAll('[data-rm]').forEach(b=>b.onclick=()=>{a.splice(+b.dataset.rm,1);localStorage.setItem(NS+'log',JSON.stringify(a));draw()})};
+  $('add').onclick=()=>{if(!$('t1').value.trim())return;const a=JSON.parse(localStorage.getItem(NS+'log')||'[]');
+   a.push({t:$('t1').value,y:$('t2').value,d:$('t3').value});localStorage.setItem(NS+'log',JSON.stringify(a));$('t1').value=$('t2').value=$('t3').value='';draw()};
+  draw();
+ }
+ else if(k==='scale'){
+  el.innerHTML=`<label>${S().scaleCm} <input id="cm" type="number" value="5" min="0" step="0.1"></label>
+  <label>${S().scaleRatio} <input id="ratio" type="number" value="1000000" min="1"></label><p id="out"></p>
+  <h3>${S().timeline}</h3>${timelineHTML()}`;
+  const upd=()=>{$('out').textContent=S().realKm+' '+(($('cm').value*$('ratio').value)/100000).toLocaleString()};
+  $('cm').oninput=upd;$('ratio').oninput=upd;upd();
+ }
+ else if(k==='geometry'){
+  el.innerHTML=`<label>${S().base} <input id="base" type="number" value="230" min="1"></label>
+  <label>${S().height} <input id="h" type="number" value="147" min="1"></label><p id="out"></p>
+  <h3>${S().timeline}</h3>${timelineHTML()}`;
+  const upd=()=>{const b=+$('base').value,h=+$('h').value;const vol=(b*b*h/3).toLocaleString(undefined,{maximumFractionDigits:0});
+   const ang=(Math.atan(h/(b/2))*180/Math.PI).toFixed(1);$('out').textContent=S().volume+' '+vol+' · '+S().slope+' '+ang};
+  $('base').oninput=upd;$('h').oninput=upd;upd();
+ }
+ else if(k==='voyage'){
+  el.innerHTML=`<label>${S().distance} <input id="dist" type="number" value="6000" min="0"></label>
+  <label>${S().speed} <input id="spd" type="number" value="150" min="1"></label><p id="out"></p>
+  <h3>${S().timeline}</h3>${timelineHTML()}`;
+  const upd=()=>{$('out').textContent=S().days+' '+Math.ceil($('dist').value/Math.max(1,$('spd').value))};
+  $('dist').oninput=upd;$('spd').oninput=upd;upd();
+ }
+ else if(k==='transcribe'){
+  const t=C().terms[Math.floor(Math.random()*C().terms.length)];
+  el.innerHTML=`<p>${S().transcribe}</p><div class="card"><strong id="target">${escH(t.term[lang])}</strong><br><small>${escH(t.def[lang])}</small></div>
+  <input id="inp" style="width:100%"><button id="ver">${S().verify}</button><p id="out"></p><h3>${S().timeline}</h3>${timelineHTML()}`;
+  $('ver').onclick=()=>{$('out').textContent=$('inp').value.trim()===t.term[lang]?S().exact:S().differs};
+ }
+ else if(k==='strata'){
+  const layers=[...C().items].sort((a,b)=>b.year-a.year);let picked=[];
+  el.innerHTML=`<p>${S().layers}</p><div id="btns"></div><p id="msg"></p><button id="rst" class="ghost">${S().reset}</button><h3>${S().timeline}</h3>${timelineHTML()}`;
+  const shuffled=[...layers].sort(()=>0.5-Math.random());
+  const draw=()=>{$('btns').innerHTML=shuffled.map(i=>`<button data-n="${escH(i.name.en)}" class="${picked.includes(i.name.en)?'done':''}">${escH(i.name[lang])}</button>`).join('');
+   $('btns').querySelectorAll('button').forEach(b=>b.onclick=()=>{if(picked.includes(b.dataset.n))return;picked.push(b.dataset.n);
+    const ok=JSON.stringify(picked)===JSON.stringify(layers.slice(0,picked.length).map(i=>i.name.en));
+    $('msg').textContent=picked.length===layers.length&&ok?S().wellDone:S().tryAgain;draw()})};
+  draw();$('rst').onclick=()=>{picked=[];$('msg').textContent='';draw()};
+ }
+ else if(k==='story'){
+  el.innerHTML=`<label>${S().title} <select id="sel">${C().items.map((i,x)=>`<option value="${x}">${escH(i.name[lang])}</option>`).join('')}</select></label>
+  <button id="gen">${S().generate}</button><div class="card" id="out"></div>`;
+  $('gen').onclick=()=>{const i=C().items[$('sel').value];const t=C().terms[Math.floor(Math.random()*C().terms.length)];
+   const f=C().facts[Math.floor(Math.random()*C().facts.length)][lang];
+   $('out').textContent=S().story+': '+i.name[lang]+' ('+fmtY(i.year)+'). '+i.detail[lang]+' '+t.term[lang]+': '+t.def[lang]+' '+f};
+ }
+}
+function render(){
+ document.documentElement.lang=lang==='pt'?'pt-BR':lang;$('lang').value=lang;
+ $('h1').textContent=`ARA ${D.num} · ${D.roleNames[lang]} · ${C().name[lang]}`;$('tag').textContent=C().tagline[lang];
+ $('toolH').textContent=S().tool+': '+D.toolTitle[lang];$('factsH').textContent=S().facts;$('q').placeholder=S().search;
+ $('quizH').textContent=S().quiz;$('check').textContent=S().check;$('notesH').textContent=S().notes;$('saveNote').textContent=S().save;$('home').textContent=S().home;
+ const favs=JSON.parse(localStorage.getItem(NS+'favs')||'[]');
+ const drawFacts=()=>{const q=$('q').value.toLowerCase();$('facts').innerHTML=C().facts.map((f,i)=>({f,i})).filter(x=>x.f[lang].toLowerCase().includes(q)).map(x=>`<div class="card">${escH(x.f[lang])} <button data-fav="${x.i}">${favs.includes(x.i)?'★':'☆'} ${S().fav}</button></div>`).join('');
+  $('facts').querySelectorAll('[data-fav]').forEach(b=>b.onclick=()=>{const i=+b.dataset.fav;const a=JSON.parse(localStorage.getItem(NS+'favs')||'[]');const j=a.indexOf(i);j<0?a.push(i):a.splice(j,1);localStorage.setItem(NS+'favs',JSON.stringify(a));render()})};
+ $('q').oninput=drawFacts;drawFacts();
+ $('quiz').innerHTML=C().quiz.map((qq,i)=>`<div class="card"><p>${escH(qq.q[lang])}</p>${qq.options.map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}"> ${escH(o[lang])}</label>`).join('')}</div>`).join('');
+ $('score').textContent=S().score+': '+(localStorage.getItem(NS+'score')||'0');
+ tool();
+}
+$('check').onclick=()=>{let sc=0;const fb=C().quiz.map((qq,i)=>{const sel=document.querySelector(`input[name=q${i}]:checked`);const ok=sel&&+sel.value===qq.answer;if(ok)sc++;return (i+1)+'. '+(ok?S().correct:S().wrong)});localStorage.setItem(NS+'score',sc);$('score').textContent=S().score+': '+sc+'/3';$('feedback').innerHTML=fb.join('<br>')};
+$('lang').onchange=e=>{lang=e.target.value;localStorage.setItem(NS+'lang',lang);render()};
+$('notes').value=localStorage.getItem(NS+'notes')||'';$('notes').oninput=e=>localStorage.setItem(NS+'notes',e.target.value);
+render();
+</script></body></html>
